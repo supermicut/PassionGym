@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy Policy | Passion Gym</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Passion Gym: a hex chain-puzzle workout game with seven clients, illustrated 10-episode stories and unlockable outfits. 18+.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Outfit:wght@300;400;500;600;700&family=Kaushan+Script&family=Special+Elite&display=swap" rel="stylesheet">
+<style>
+/* Layout: one hash-routed page. Home = playable hex board hero, session steps, client dossiers, phone carousel, features.
+   Privacy and Terms are their own views with a sticky table of contents. */
+:root{
+  --bg:#f3faf9; --bg-2:#e4f4f2; --card:#ffffff; --ink:#0f2d2b; --muted:#56706d; --line:#cfe4e1;
+  --teal:#11877e; --teal-2:#1bb0a3; --teal-deep:#0b5f59; --rose:#d4223a; --sun:#ffcb2b; --sun-ink:#3a2a00;
+  --paper:#f6efdc; --paper-ink:#2c2a24; --paper-line:#d9cfb4;
+  --f-display:"Big Shoulders Display", "Arial Narrow", Impact, sans-serif;
+  --f-body:"Outfit", "Segoe UI", system-ui, sans-serif;
+  --f-script:"Kaushan Script", "Brush Script MT", cursive;
+  --f-type:"Special Elite", "Courier New", monospace;
+  --radius:18px; --wrap:1160px;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#08201f; --bg-2:#0d2b29; --card:#103331; --ink:#e4f3f1; --muted:#97b6b2; --line:#1e4643;
+  --teal:#3cc7b8; --teal-2:#5fdccd; --teal-deep:#0a4a45; --rose:#ff5a6e; --sun:#ffcf3d; --sun-ink:#2b1f00;
+  --paper:#e9e0c8; --paper-ink:#24221d; --paper-line:#c9bd9c; color-scheme:dark }}
+:root[data-theme="dark"]{
+  --bg:#08201f; --bg-2:#0d2b29; --card:#103331; --ink:#e4f3f1; --muted:#97b6b2; --line:#1e4643;
+  --teal:#3cc7b8; --teal-2:#5fdccd; --teal-deep:#0a4a45; --rose:#ff5a6e; --sun:#ffcf3d; --sun-ink:#2b1f00;
+  --paper:#e9e0c8; --paper-ink:#24221d; --paper-line:#c9bd9c; color-scheme:dark }
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--f-body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--bg)}
+a{color:var(--teal)}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--f-display);font-weight:900;line-height:.95;letter-spacing:.005em;text-wrap:balance;margin:0;text-transform:uppercase}
+p{margin:0}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.hexbg{background-color:var(--bg-2);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 66 0 50V17L28 1l28 16v33L28 66zm0 31V66' fill='none' stroke='%2311877e' stroke-opacity='.09' stroke-width='1.2'/%3E%3C/svg%3E")}
+
+/* NAV */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
+.brand{display:flex;align-items:baseline;gap:6px;text-decoration:none;color:var(--ink)}
+.brand .p{font-family:var(--f-script);color:var(--rose);font-size:26px;line-height:1}
+.brand .g{font-family:var(--f-display);font-weight:900;color:var(--teal);font-size:28px;letter-spacing:.04em;line-height:1}
+.links{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.links a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;padding:8px 12px;border-radius:999px}
+.links a:hover,.links a[aria-current="page"]{background:var(--bg-2);color:var(--teal)}
+.navcta{display:none}
+@media (max-width:820px){.links .sec{display:none}}
+@media (max-width:520px){.links{gap:0}.links a{padding:8px 8px;font-size:14px}.brand .p{font-size:22px}.brand .g{font-size:24px}}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-weight:600;border-radius:16px;padding:12px 22px 12px 16px;transition:transform .15s ease, box-shadow .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-play{background:var(--sun);color:var(--sun-ink);box-shadow:0 5px 0 color-mix(in srgb,var(--sun) 55%,#7a5500)}
+.btn-play:hover{box-shadow:0 7px 0 color-mix(in srgb,var(--sun) 55%,#7a5500)}
+.btn-play small{display:block;font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;opacity:.75;line-height:1.1}
+.btn-play b{display:block;font-family:var(--f-display);font-size:24px;line-height:1;letter-spacing:.02em}
+.btn-ghost{color:var(--ink);border:1.5px solid var(--line);padding:12px 20px;background:var(--card)}
+.age{display:inline-grid;place-items:center;width:46px;height:46px;border:2px solid var(--rose);color:var(--rose);font:800 16px/1 var(--f-display);border-radius:50%;letter-spacing:.02em}
+
+/* HERO */
+.hero{padding-block:56px 72px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+.word{line-height:.8}
+.word .p{font-family:var(--f-script);color:var(--rose);font-size:clamp(64px,9vw,118px);display:block;transform:rotate(-4deg);transform-origin:left bottom;margin-left:-4px;animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+.word .g{font-family:var(--f-display);font-weight:900;color:var(--teal);font-size:clamp(110px,16vw,210px);display:block;letter-spacing:.02em;margin-top:-6px;animation:rise .9s .12s cubic-bezier(.2,.8,.2,1) both}
+.tag{font-size:clamp(20px,2.2vw,26px);font-weight:600;line-height:1.25;margin-top:18px;animation:rise .9s .24s both}
+.tag em{font-style:normal;color:var(--rose);display:block}
+.lede{color:var(--muted);max-width:46ch;margin-top:16px;animation:rise .9s .32s both}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:28px;animation:rise .9s .4s both}
+@keyframes rise{from{transform:translateY(18px)}to{transform:none}}
+
+/* PLAYABLE BOARD */
+.game{background:var(--card);border-radius:28px;box-shadow:0 30px 60px -30px color-mix(in srgb,var(--teal-deep) 60%,transparent),0 0 0 1px var(--line);overflow:hidden;min-width:0}
+.hud{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding:16px 18px 10px}
+.meter{display:flex;flex-direction:column;gap:5px;font-size:13px;color:var(--muted);font-weight:500;min-width:0}
+.meter .bar{height:12px;border-radius:99px;background:var(--bg-2);overflow:hidden}
+.meter .bar i{display:block;height:100%;width:0;border-radius:inherit;transition:width .35s ease}
+.meter.vit .bar i{background:linear-gradient(90deg,#57c43a,#8be05b)}
+.meter.wk .bar i{background:linear-gradient(90deg,#8b5cf6,#b28cff)}
+.meter .val{font-variant-numeric:tabular-nums;color:var(--ink);font-weight:600}
+.moves{width:78px;height:68px;display:grid;place-items:center;align-content:center;color:#fff;background:linear-gradient(160deg,#ff9c3a,#f26a12);clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}
+.moves b{font:900 34px/0.9 var(--f-display);font-variant-numeric:tabular-nums}
+.moves span{font-size:11px;font-weight:600;letter-spacing:.04em}
+.chainline{text-align:center;font-weight:600;color:var(--muted);font-size:15px;min-height:24px;font-variant-numeric:tabular-nums}
+.chainline.boost{color:#3e9f22}
+.board{position:relative;margin:4px auto 18px;touch-action:none;user-select:none;-webkit-user-select:none;width:calc(100% - 28px)}
+.tile{position:absolute;display:grid;place-items:center;cursor:pointer;transition:transform .18s ease}
+.tile .hx{position:absolute;inset:0;clip-path:polygon(25% 2%,75% 2%,99% 50%,75% 98%,25% 98%,1% 50%);background:linear-gradient(180deg,#ffffff,#e3eef1);box-shadow:inset 0 -6px 0 #c9dbe0}
+.tile .hx::after{content:"";position:absolute;inset:7%;clip-path:inherit;background:linear-gradient(180deg,#f9fcfd,#edf4f6)}
+.tile img{position:relative;width:62%;pointer-events:none;filter:drop-shadow(0 3px 2px rgba(0,0,0,.18))}
+.tile.on .hx{background:linear-gradient(180deg,#ffe58a,#f5c518)}
+.tile.on .hx::after{background:linear-gradient(180deg,#fff6cf,#ffe48a)}
+.tile.on{transform:scale(1.06)}
+.tile.pop{animation:pop .28s ease forwards}
+.tile.drop{animation:drop .32s cubic-bezier(.3,1.4,.5,1) both}
+@keyframes pop{to{transform:scale(0);opacity:0}}
+@keyframes drop{from{transform:translateY(-30px) scale(.6);opacity:0}}
+.board svg{position:absolute;inset:0;pointer-events:none;overflow:visible}
+.over{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:12px;background:color-mix(in srgb,var(--card) 82%,transparent);backdrop-filter:blur(3px);text-align:center;border-radius:14px}
+.over h3{font-size:38px;color:var(--ink)}
+.over p{color:var(--muted);font-variant-numeric:tabular-nums}
+.over button{font:inherit;font-weight:600;border:0;border-radius:14px;padding:10px 22px;background:var(--sun);color:var(--sun-ink);cursor:pointer;box-shadow:0 4px 0 color-mix(in srgb,var(--sun) 55%,#7a5500)}
+.hint{text-align:center;font-size:13px;color:var(--muted);padding:0 16px 16px}
+
+/* SECTIONS */
+section{padding-block:88px}
+.eyebrow{font:600 13px/1 var(--f-body);letter-spacing:.16em;text-transform:uppercase;color:var(--rose);margin-bottom:14px}
+.h2{font-size:clamp(46px,6.4vw,84px);color:var(--ink)}
+.sub{color:var(--muted);max-width:56ch;margin-top:14px;font-size:18px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+
+/* STEPS */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
+.step{position:relative;padding:28px 26px 26px;background:var(--card);border-radius:var(--radius);border:1px solid var(--line);min-width:0}
+.step .n{font:900 64px/1 var(--f-display);color:var(--teal);opacity:.22;position:absolute;right:18px;top:12px}
+.step h3{font-size:30px;margin-bottom:10px;max-width:12ch}
+.step p{color:var(--muted)}
+.mult{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.chip{font-size:13px;font-weight:600;padding:5px 11px;border-radius:999px;background:var(--bg-2);color:var(--ink)}
+.chip.up{background:color-mix(in srgb,#3ea64a 18%,var(--card));color:color-mix(in srgb,#2c8c39 80%,var(--ink))}
+.chip.down{background:color-mix(in srgb,var(--rose) 14%,var(--card));color:var(--rose)}
+
+/* CLIENT DOSSIERS */
+.clients{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.dossier{background:var(--paper);color:var(--paper-ink);border-radius:6px;padding:22px 22px 24px;box-shadow:0 18px 30px -18px rgba(0,0,0,.45),0 1px 0 var(--paper-line);position:relative;background-image:repeating-linear-gradient(180deg,transparent 0 29px,var(--paper-line) 29px 30px);transition:transform .25s ease;min-width:0}
+.dossier:nth-child(1){transform:rotate(-1.2deg)}.dossier:nth-child(2){transform:rotate(.8deg)}.dossier:nth-child(3){transform:rotate(-.5deg)}
+.dossier:hover{transform:rotate(0) translateY(-6px)}
+.dossier .no{font:13px/1 var(--f-type);letter-spacing:.06em;opacity:.7}
+.dossier h3{font:400 28px/1.15 var(--f-type);text-transform:none;margin:8px 0 14px;letter-spacing:0}
+.dossier .photo{background:#fff;padding:8px 8px 30px;box-shadow:0 6px 14px rgba(0,0,0,.18);transform:rotate(-2deg);width:62%;margin:0 0 16px;position:relative}
+.dossier .photo::before{content:"";position:absolute;top:-10px;left:30%;width:40%;height:20px;background:rgba(255,236,170,.75);transform:rotate(3deg)}
+.dossier .photo img{aspect-ratio:3/4;object-fit:cover;object-position:top;width:100%;background:#e8eef0}
+.dossier .photo span{position:absolute;bottom:6px;left:0;right:0;text-align:center;font:20px/1 var(--f-script);color:#333}
+.dossier dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:0;font:15px/1.6 var(--f-type)}
+.dossier dt{opacity:.6}
+.dossier dd{margin:0}
+.dossier .lk{color:#2a7d33}.dossier .dl{color:#b4232f}
+.dossier .note{margin-top:14px;font:15px/1.5 var(--f-type);color:#2f4ea8}
+.stamp{position:absolute;right:16px;top:118px;font:20px/1 var(--f-type);color:#c0283a;border:2.5px solid #c0283a;padding:6px 10px;transform:rotate(-12deg);opacity:.8;letter-spacing:.06em}
+.locked{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+.lock{border:1.5px dashed var(--line);border-radius:14px;padding:16px;display:flex;align-items:center;gap:12px;color:var(--muted);font-size:14px}
+.lock b{font:900 22px/1 var(--f-display);color:var(--ink);letter-spacing:.03em}
+.lock svg{flex:none}
+
+/* CAROUSEL */
+.shots{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px max(20px,env(safe-area-inset-left,0px)) 30px;scrollbar-width:none;max-width:var(--wrap);margin:0 auto}
+.shots::-webkit-scrollbar{display:none}
+.shot{flex:0 0 clamp(220px,26vw,280px);scroll-snap-align:center;display:flex;flex-direction:column;gap:14px}
+.phone{border-radius:30px;padding:8px;background:linear-gradient(160deg,#1a3836,#0b1f1e);box-shadow:0 26px 40px -24px rgba(0,0,0,.6);transition:transform .3s ease}
+.phone img{border-radius:23px;aspect-ratio:884/1558;object-fit:cover;width:100%}
+.shot:hover .phone{transform:translateY(-8px) rotate(-1deg)}
+.shot h3{font-size:26px;color:var(--ink)}
+.shot p{color:var(--muted);font-size:15px;margin-top:-8px}
+.car-ctl{display:flex;gap:10px}
+.car-ctl button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.car-ctl button:hover{border-color:var(--teal);color:var(--teal)}
+
+/* FEATURES */
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.feat > div{background:var(--card);padding:28px 26px;min-width:0}
+.feat h3{font-size:28px;margin-bottom:8px}
+.feat p{color:var(--muted);font-size:16px}
+.feat .ic{width:44px;height:44px;margin-bottom:14px}
+
+/* BIG CTA */
+.cta{background:linear-gradient(135deg,var(--teal-deep),#0e7a72 55%,#14a093);color:#fff;border-radius:32px;padding:56px 48px;display:grid;grid-template-columns:1.3fr 1fr;gap:30px;align-items:center;overflow:hidden;position:relative}
+.cta h2{font-size:clamp(46px,6vw,78px);color:#fff}
+.cta p{opacity:.85;margin-top:12px;max-width:44ch}
+.cta img{border-radius:16px;box-shadow:0 20px 40px -20px rgba(0,0,0,.6);transform:rotate(2deg)}
+
+/* FOOTER */
+footer{padding-block:40px 48px;border-top:1px solid var(--line);margin-top:40px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between}
+footer nav{display:flex;gap:18px;flex-wrap:wrap}
+footer a{color:var(--ink);text-decoration:none}
+footer a:hover{color:var(--teal)}
+
+/* LEGAL */
+.legal{padding-block:56px 40px}
+.legal .wrap{display:grid;grid-template-columns:240px minmax(0,1fr);gap:56px;align-items:start}
+.toc{position:sticky;top:calc(env(safe-area-inset-top,0px) + 88px);font-size:14px;display:flex;flex-direction:column;gap:2px}
+.toc b{font:600 12px/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.toc a{color:var(--muted);text-decoration:none;padding:5px 10px;border-left:2px solid var(--line)}
+.toc a:hover{color:var(--teal);border-color:var(--teal)}
+.doc{max-width:72ch;min-width:0}
+.doc h1{font-size:clamp(54px,8vw,96px);color:var(--ink)}
+.doc .meta{color:var(--muted);margin:14px 0 30px;font-size:15px}
+.doc h2{font-size:34px;margin:44px 0 12px;color:var(--ink);scroll-margin-top:90px}
+.doc h3{font:600 18px/1.3 var(--f-body);text-transform:none;margin:22px 0 6px}
+.doc p,.doc li{color:color-mix(in srgb,var(--ink) 86%,var(--muted))}
+.doc p+p{margin-top:12px}
+.doc ul{padding-left:20px;margin:10px 0}
+.doc li{margin:5px 0}
+.summary{background:var(--bg-2);border-radius:var(--radius);padding:22px 24px;display:grid;gap:10px}
+.summary div{display:flex;gap:12px;align-items:flex-start}
+.summary svg{flex:none;margin-top:4px}
+.tbl{overflow-x:auto;margin:16px 0;border:1px solid var(--line);border-radius:14px}
+.tbl table{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}
+.tbl th,.tbl td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{font-weight:600;background:var(--bg-2);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.tbl tr:last-child td{border-bottom:0}
+
+@media (max-width:960px){
+  .hero .wrap{grid-template-columns:1fr}
+  .game{max-width:520px;width:100%;margin:0 auto}
+  .steps,.clients,.feat{grid-template-columns:1fr 1fr}
+  .locked{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr;padding:44px 28px}
+  .legal .wrap{grid-template-columns:1fr;gap:20px}
+  .toc{position:static;flex-direction:row;flex-wrap:wrap;gap:6px}
+  .toc b{width:100%}
+  .toc a{border:1px solid var(--line);border-radius:99px;padding:4px 12px}
+}
+@media (max-width:620px){
+  section{padding-block:64px}
+  .steps,.clients,.feat,.locked{grid-template-columns:1fr}
+  .dossier{transform:none!important}
+  .hero{padding-block:32px 52px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<link rel="canonical" href="https://supermicut.github.io/PassionGym/privacy.html">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Passion Gym home"><span class="p">Passion</span><span class="g">GYM</span></a>
+    <nav class="links" aria-label="Main">
+      <a class="sec" href="index.html#how">Gameplay</a>
+      <a class="sec" href="index.html#clients">Clients</a>
+      <a class="sec" href="index.html#screens">Screens</a>
+      <a href="privacy.html" data-route="privacy" aria-current="page">Privacy</a>
+      <a href="terms.html" data-route="terms">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main id="view-privacy">
+  <div class="legal">
+    <div class="wrap">
+      <nav class="toc" aria-label="Privacy sections">
+        <b>On this page</b>
+        <a href="#p-who">Who we are</a><a href="#p-collect">What we collect</a><a href="#p-firebase">Firebase</a><a href="#p-ads">Ads (Yodo1 MAS)</a><a href="#p-legal">Legal bases</a><a href="#p-choices">Your choices</a><a href="#p-retention">Retention</a><a href="#p-rights">Your rights</a><a href="#p-children">Age limit</a><a href="#p-changes">Changes &amp; contact</a>
+      </nav>
+      <article class="doc">
+        <p class="eyebrow">Passion Gym</p>
+        <h1>Privacy Policy</h1>
+        <p class="meta">Effective date: 17 December 2026</p>
+
+        <div class="summary">
+          <div><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="8" fill="var(--teal)"/><path d="m5.5 9.2 2.3 2.3 4.7-5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg><p>No account. We never ask for your name, email, contacts, photos or precise location.</p></div>
+          <div><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="8" fill="var(--teal)"/><path d="m5.5 9.2 2.3 2.3 4.7-5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg><p>Your game progress is saved on your device.</p></div>
+          <div><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="8" fill="var(--teal)"/><path d="m5.5 9.2 2.3 2.3 4.7-5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg><p>Google Firebase collects anonymous usage statistics so we can fix problems and improve the game.</p></div>
+          <div><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="8" fill="var(--teal)"/><path d="m5.5 9.2 2.3 2.3 4.7-5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg><p>Yodo1 MAS and its ad partners serve optional rewarded videos and use device identifiers to do so. You can limit ad personalisation at any time.</p></div>
+        </div>
+
+        <h2 id="p-who">Who we are</h2>
+        <p>Passion Gym (Android package <code>com.AlexandruSimion.PassionGym</code>) is developed and published by Alexandru Simion, an independent developer based in Romania ("we", "us"). We are the controller of the personal data described in this policy. This policy covers the Passion Gym app and this website.</p>
+
+        <h2 id="p-collect">What we collect</h2>
+        <h3>Data stored on your device</h3>
+        <p>Your levels, stars and hearts, coins, gems, unlocked outfits and episodes, daily goal progress and settings are stored locally on your device. We do not receive this data. Uninstalling the app or clearing its data deletes it.</p>
+        <h3>Data collected through third-party services</h3>
+        <p>The game includes software development kits (SDKs) from Google Firebase and Yodo1 MAS. These collect data automatically when you play, as summarised below and explained in the next sections.</p>
+        <div class="tbl"><table>
+          <thead><tr><th>Data</th><th>Collected by</th><th>Purpose</th></tr></thead>
+          <tbody>
+            <tr><td>App and installation identifiers (Firebase installation ID, app instance ID)</td><td>Firebase</td><td>Analytics</td></tr>
+            <tr><td>Advertising ID (Android)</td><td>Firebase, Yodo1 MAS and ad partners</td><td>Ads, ad measurement, fraud prevention, analytics</td></tr>
+            <tr><td>Device and app info: model, OS version, language, screen, app version, memory</td><td>Firebase, Yodo1 MAS and ad partners</td><td>Analytics, ad delivery</td></tr>
+            <tr><td>IP address and approximate location (country or city, derived from IP)</td><td>Firebase, Yodo1 MAS and ad partners</td><td>Ad delivery, regional statistics, fraud prevention</td></tr>
+            <tr><td>In-game events: sessions, levels played, episodes viewed, rewarded videos watched</td><td>Firebase</td><td>Understanding how the game is played</td></tr>
+            <tr><td>Ad interactions: ads shown, completed, tapped</td><td>Yodo1 MAS and ad partners</td><td>Rewards, frequency limits, measurement, billing</td></tr>
+          </tbody>
+        </table></div>
+        <p>We do not sell your personal data for money and we do not collect precise GPS location, contacts, photos, microphone audio or any account credentials.</p>
+
+        <h2 id="p-firebase">Google Firebase</h2>
+        <p>Firebase is a service of Google LLC (in the EEA and UK, Google Ireland Limited). We use:</p>
+        <ul>
+          <li><strong>Google Analytics for Firebase</strong> to see, in aggregate, how players use the game: which features are used, where players get stuck, how long sessions last and which devices are common. Analytics uses an app instance ID and, where permitted, the Android advertising ID.</li>
+        </ul>
+        <p>Google processes this data under the <a href="https://firebase.google.com/terms/data-processing-terms" target="_blank" rel="noopener">Firebase Data Processing and Security Terms</a>. More information: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and Security in Firebase</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+
+        <h2 id="p-ads">Rewarded videos (Yodo1 MAS)</h2>
+        <p>The game shows only optional rewarded videos, for example to double your coins after a session or to get extra moves or energy. There are no banner ads. You choose when to watch one.</p>
+        <p>Ads are delivered through the Yodo1 Managed Ad Service (MAS), provided by Yodo1 Ltd. MAS is a mediation platform: when you ask for a video, it requests ads from several ad networks and shows the best available one. Depending on your region, these networks can include Google AdMob, AppLovin, Unity Ads, ironSource, Mintegral, Pangle, Liftoff (Vungle), InMobi and Meta Audience Network. Yodo1 and these partners act as independent controllers of the data they collect and use it to serve, cap, measure and verify ads and, where you allow it, to personalise ads based on your interests.</p>
+        <p>The game uses the consent and age tools built into Yodo1 MAS. Where the law requires it (for example in the European Economic Area, the United Kingdom and some US states), you are asked for consent before your data is used for personalised advertising. If you decline, you still get ads, but they are not personalised.</p>
+        <p>To learn more, see the privacy information published by <a href="https://www.yodo1.com/" target="_blank" rel="noopener">Yodo1</a>, <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google (AdMob)</a>, <a href="https://www.applovin.com/privacy/" target="_blank" rel="noopener">AppLovin</a> and <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Unity</a>.</p>
+
+        <h2 id="p-legal">Legal bases (EEA and UK)</h2>
+        <ul>
+          <li><strong>Consent</strong> for personalised advertising and the related use of your advertising ID. You can withdraw it at any time.</li>
+          <li><strong>Legitimate interests</strong> for aggregate analytics, non-personalised ads, fraud prevention and keeping the game secure. These help us keep a free game working and funded.</li>
+          <li><strong>Performance of a contract</strong> to deliver the rewards you choose to earn by watching a video.</li>
+        </ul>
+
+        <h2 id="p-choices">Your choices</h2>
+        <ul>
+          <li><strong>Advertising ID:</strong> on Android, go to Settings › Privacy › Ads (or Settings › Google › Ads) to delete or reset your advertising ID. Once deleted, apps receive a string of zeros instead.</li>
+          <li><strong>Ad consent:</strong> you can change your choice in the consent dialog shown by the game, or by clearing the app's data, which shows the dialog again on the next launch.</li>
+          <li><strong>Rewarded videos:</strong> they are optional. If you never tap a video button, no ad is shown.</li>
+          <li><strong>Everything:</strong> uninstalling the game stops all collection from the app.</li>
+        </ul>
+
+        <h2 id="p-retention">Retention and transfers</h2>
+        <p>Local game data stays on your device until you uninstall the app or clear its data. Google Analytics event data is kept for the period set in our Analytics settings, at most 14 months. Ad partners keep data according to their own policies.</p>
+        <p>Google, Yodo1 and some ad partners process data outside the EEA, including in the United States and Singapore. These transfers rely on safeguards such as the EU Standard Contractual Clauses or the EU–US Data Privacy Framework.</p>
+
+        <h2 id="p-rights">Your rights</h2>
+        <p>If you are in the EEA or the UK, you have the right to access, correct, delete, restrict or object to the processing of your personal data, the right to data portability and the right to withdraw consent. Because we do not run accounts or servers of our own, we cannot link Firebase or ad data to you by name. To help us find your data, include your Firebase installation ID or advertising ID if you contact us, and we will pass deletion requests to Google and Yodo1. You can also complain to your data protection authority. In Romania this is the Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP).</p>
+        <p>If you are a California resident, you have the right to know, delete and correct personal information and to opt out of "sharing" for cross-context behavioural advertising. You can exercise the opt-out by declining personalised ads in the consent dialog or by deleting your advertising ID. We do not sell personal information for money.</p>
+
+        <h2 id="p-children">Age limit</h2>
+        <p>Passion Gym is intended for adults aged 18 and over. It is not directed at children and we do not knowingly collect data from anyone under 18. If you believe a minor has used the game, contact us and we will ask Google and Yodo1 to delete the related data.</p>
+
+        <h2 id="p-changes">Changes and contact</h2>
+        <p>We may update this policy when the game or the services it uses change. We will post the new version on this page with a new effective date.</p>
+        <p>Questions or requests: email <a href="mailto:alexandru.simion.1983@gmail.com">alexandru.simion.1983@gmail.com</a>. Developer: Alexandru Simion, Romania.</p>
+      </article>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="p">Passion</span><span class="g">GYM</span></a>
+    <nav aria-label="Footer">
+      <a href="index.html#how">Gameplay</a><a href="index.html#clients">Clients</a><a href="privacy.html" data-route="privacy" aria-current="page">Privacy Policy</a><a href="terms.html" data-route="terms">Terms of Use</a>
+      <a href="https://play.google.com/store/apps/details?id=com.AlexandruSimion.PassionGym" target="_blank" rel="noopener">Google Play</a>
+    </nav>
+    <p>© 2026 Alexandru Simion · For players 18+</p>
+  </div>
+</footer>
+</body>
+</html>
